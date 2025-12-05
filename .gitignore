@@ -1,0 +1,75 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# Django stuff:
+# Ignore local DB
+db.sqlite3
+db.sqlite3-journal
+# Ignore media and static built files
+media/
+staticfiles/
+
+# Logs
+*.log
+
+# Local settings
+local_settings.py
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OneDrive/temp files and Office temp files
+~$*
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Coverage/CI
+coverage.xml
+nose2-junit.xml
+
+# Build artifacts
+__pypackages__/
+*.egg
